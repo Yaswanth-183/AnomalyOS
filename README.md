@@ -57,16 +57,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Copy your existing `src/` folder and `models/` folder and `drain3.ini`
-from your AnomalyOS_v2 project into the root of this folder:
 
-```
-AnomalyOS_MERN/
-├── src/           ← copy from AnomalyOS_v2/src
-├── models/        ← copy from AnomalyOS_v2/models
-├── drain3.ini     ← copy from AnomalyOS_v2/drain3.ini
-├── output/        ← created automatically
-```
 
 Set your Groq API key in `src/agents/rca_agent.py`:
 ```python
